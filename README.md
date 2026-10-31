@@ -6,7 +6,7 @@
 # Shakeef Ahmed Rakin
 Full Stack Engineer
 
-Senior Full Stack Engineer with over 2 years of professional experience and 4+ years of project depth. I architect end-to-end SaaS products across web, mobile, and desktop, and ship production-grade AI/ML pipelines.
+Senior Full Stack Engineer with 2+ years of professional experience and 4+ years of project and research experience, specializing in architecting and scaling production-grade software across web, mobile, and desktop. Experienced in end-to-end SaaS development, platform architecture, infrastructure modernization, and building secure, reliable backend systems. Also experienced in applied AI/ML, including production LLM pipelines, custom model development, and research-driven applications.
 
 ---
 
