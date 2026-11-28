@@ -1,4 +1,4 @@
-<a href="https://daily.dev/shakeefahmedrakin"><img src="https://api.daily.dev/devcards/v2/HfCa07G0cBhIKZ0AAyW74.png?type=default&r=itq" width="356" alt="Shakeef Ahmed Rakin's Dev Card"/></a>
+<a href="https://daily.dev/shakeefahmedrakin"><img src="https://api.daily.dev/devcards/v2/HfCa07G0cBhIKZ0AAyW74.png?type=wide&r=ph3" width="652" alt="Shakeef Ahmed Rakin's Dev Card"/></a>
 
 # Shakeef Ahmed Rakin
 Full Stack Engineer
